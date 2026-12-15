@@ -2,11 +2,11 @@
 
 ## macOS
 
-Due to macOS security reasion, there are two steps need to do before execute the application.
+Due to macOS security reasons, there are two steps need to do before execute the application.
 
 ### 1. Allow applications from anywhere
 
-(1) Type following command in the terminal to disable Gatekeeper.
+(1) Type the following command in the terminal to disable Gatekeeper.
 
 ```text
 sudo spctl --master-disable
@@ -20,7 +20,7 @@ Select "Anywhere" from the "Allow applications from" dropdown menu for the optio
 
 ![Alt text](./docs/pic/macOS_AllowAppFrom.png)
 
-### 2. Remove quaratine
+### 2. Remove quarantine
 
 It needs to remove the quarantine attribute manually from the download file before executing it.
  
@@ -29,11 +29,11 @@ https://github.com/leslieyang-amec/xAisUtility/releases/download/v3.73/AIS_Confi
 
 (2) Decompress the .zip file.
 
-(3) Double clicks on the .dmg file
+(3) Double-click on the .dmg file
 
 (4) Drag out the AIS_Configuration_Tool.app file from the .dmg
 
-(5) Execute follow command
+(5) Execute the following command
 
 ```text
 xattr -r -d com.apple.quarantine /the/path/to/the/app/AIS_Configuration_Tool.app
